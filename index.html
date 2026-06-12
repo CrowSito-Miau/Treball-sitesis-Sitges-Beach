@@ -26,16 +26,19 @@
                 <div class="bg-amber-400 text-[#002447] p-2 rounded-full font-bold text-xl tracking-wider">SS</div>
                 <span class="font-extrabold text-xl tracking-widest">SITGES <span class="text-cyan-400">SURFING</span></span>
             </div>
-            <div class="hidden md:flex space-x-6 font-semibold text-sm tracking-wide">
+            <div class="hidden md:flex space-x-5 font-semibold text-xs tracking-wide">
                 <button onclick="switchTab('home')" class="nav-link text-cyan-400 hover:text-cyan-300 transition">HOME</button>
                 <button onclick="switchTab('about')" class="nav-link hover:text-cyan-400 transition">ABOUT US</button>
+                <button onclick="switchTab('benefits')" class="nav-link hover:text-cyan-400 transition">BENEFITS</button>
+                <button onclick="switchTab('safety')" class="nav-link hover:text-cyan-400 transition">SAFETY & BOOTH</button>
+                <button onclick="switchTab('rules')" class="nav-link hover:text-cyan-400 transition">SURF RULES</button>
                 <button onclick="switchTab('pricing')" class="nav-link hover:text-cyan-400 transition">PRICING</button>
                 <button onclick="switchTab('schedule')" class="nav-link hover:text-cyan-400 transition">SCHEDULE</button>
-                <button onclick="switchTab('register')" class="nav-link hover:text-cyan-400 transition">BOOK NOW</button>
+                <button onclick="switchTab('register')" class="nav-link hover:text-cyan-400 transition text-amber-400 font-bold">BOOK NOW</button>
             </div>
-            <div class="flex space-x-3 text-xs font-bold">
-                <button onclick="switchTab('login')" class="border border-white px-4 py-2 rounded hover:bg-white hover:text-[#002447] transition"><i class="fa-solid fa-user mr-1"></i> LOG IN</button>
-                <button onclick="switchTab('register')" class="bg-cyan-500 text-white px-4 py-2 rounded hover:bg-cyan-600 transition"><i class="fa-solid fa-user-plus mr-1"></i> REGISTER</button>
+            <div class="flex space-x-2 text-[11px] font-bold">
+                <button onclick="switchTab('login')" class="border border-white/70 px-3 py-1.5 rounded hover:bg-white hover:text-[#002447] transition">LOG IN</button>
+                <button onclick="switchTab('register')" class="bg-cyan-500 text-white px-3 py-1.5 rounded hover:bg-cyan-600 transition">REGISTER</button>
             </div>
         </div>
     </nav>
@@ -43,48 +46,54 @@
     <div class="flex-grow">
 
         <section id="tab-home" class="tab-content active">
-            <header class="hero-bg text-white min-h-[70vh] flex items-center">
+            <header class="hero-bg text-white min-h-[65vh] flex items-center">
                 <div class="max-w-7xl mx-auto px-6 w-full py-12 text-center md:text-left grid grid-cols-1 md:grid-cols-2 gap-8">
                     <div class="flex flex-col justify-center space-y-6">
-                        <span class="bg-amber-400 text-[#002447] text-xs font-bold px-3 py-1 rounded-full self-center md:self-start uppercase tracking-wider">Grand Opening!</span>
+                        <span class="bg-amber-400 text-[#002447] text-xs font-bold px-3 py-1 rounded-full self-center md:self-start uppercase tracking-wider">Grand Opening 2026</span>
                         <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-none">
                             LEARN TO SURF<br><span class="text-cyan-400">LIVE SITGES</span>
                         </h1>
-                        <p class="text-lg font-medium text-gray-200 max-w-xl">
-                            We inaugurate a brand new surfing club in Sitges, Aiguadolç called **Sitges Surfing**. Here you are going to learn how to surf!
+                        <p class="text-base font-medium text-gray-200 max-w-xl">
+                            We inaugurate a new surfing club in Sitges, Aiguadolç called <strong>Sitges Surfing</strong>! Here you are going to learn how to surf with our certified coaches.
                         </p>
                         <div class="flex flex-wrap justify-center md:justify-start gap-4">
                             <button onclick="switchTab('register')" class="bg-cyan-500 hover:bg-cyan-600 font-bold px-6 py-3 rounded text-sm transition shadow-lg"><i class="fa-solid fa-wpforms mr-2"></i> REGISTER ON OUR WEB</button>
-                            <button onclick="switchTab('pricing')" class="bg-[#002447]/80 hover:bg-[#002447] border border-cyan-400/50 font-bold px-6 py-3 rounded text-sm transition">VIEW MONTHLY PLANS</button>
+                            <button onclick="switchTab('benefits')" class="bg-[#002447]/80 hover:bg-[#002447] border border-cyan-400/50 font-bold px-6 py-3 rounded text-sm transition">SEE CLUB BENEFITS</button>
                         </div>
                     </div>
                     <div class="hidden md:flex items-center justify-center">
-                        <div class="bg-[#003366]/80 backdrop-blur-md rounded-xl p-6 border border-white/10 space-y-4 w-80 shadow-2xl text-left">
-                            <h3 class="text-cyan-400 font-bold text-sm uppercase tracking-wider border-b border-cyan-500/30 pb-2">Club Highlights</h3>
-                            <p class="text-xs"><i class="fa-regular fa-calendar text-cyan-400 mr-2"></i> <strong>Dates:</strong> June 2nd to September 5th</p>
-                            <p class="text-xs"><i class="fa-regular fa-clock text-cyan-400 mr-2"></i> <strong>Duration:</strong> 2 hours per class</p>
-                            <p class="text-xs"><i class="fa-solid fa-location-dot text-cyan-400 mr-2"></i> <strong>Location:</strong> Aiguadolç, Sitges</p>
+                        <div class="bg-[#003366]/80 backdrop-blur-md rounded-xl p-6 border border-white/10 space-y-4 w-85 shadow-2xl text-left">
+                            <h3 class="text-cyan-400 font-bold text-sm uppercase tracking-wider border-b border-cyan-500/30 pb-2">Quick Information</h3>
+                            <p class="text-xs"><i class="fa-regular fa-calendar text-cyan-400 mr-2"></i> <strong>Dates:</strong> June 2nd to September 5th (All Summer Long)</p>
+                            <p class="text-xs"><i class="fa-regular fa-clock text-cyan-400 mr-2"></i> <strong>Class Duration:</strong> 2 Hours per lesson</p>
+                            <p class="text-xs"><i class="fa-solid fa-location-dot text-cyan-400 mr-2"></i> <strong>Spot:</strong> Aiguadolç Beach, Sitges</p>
+                            <p class="text-xs"><i class="fa-solid fa-users text-cyan-400 mr-2"></i> <strong>Groups:</strong> Small groups (Max 8 students per monitor)</p>
                         </div>
                     </div>
                 </div>
             </header>
             
             <div class="bg-white border-b py-8 px-6">
-                <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
-                    <div class="p-4 bg-slate-50 rounded-lg">
-                        <i class="fa-solid fa-umbrella-beach text-3xl text-cyan-500 mb-2"></i>
-                        <h4 class="font-bold text-sm">Premium Spot</h4>
-                        <p class="text-xs text-gray-500 mt-1">Based right on the legendary Aiguadolç beach.</p>
+                <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                    <div class="p-3 bg-slate-50 rounded-lg">
+                        <i class="fa-solid fa-surfboard text-2xl text-cyan-500 mb-1"></i>
+                        <h4 class="font-bold text-xs">Surfboard Included</h4>
+                        <p class="text-[11px] text-gray-500">Premium quality material included for every level.</p>
                     </div>
-                    <div class="p-4 bg-slate-50 rounded-lg">
-                        <i class="fa-solid fa-stopwatch text-3xl text-cyan-500 mb-2"></i>
-                        <h4 class="font-bold text-sm">2-Hour Lessons</h4>
-                        <p class="text-xs text-gray-500 mt-1">Plenty of active time in the water to catch waves.</p>
+                    <div class="p-3 bg-slate-50 rounded-lg">
+                        <i class="fa-solid fa-shirt text-2xl text-cyan-500 mb-1"></i>
+                        <h4 class="font-bold text-xs">Wetsuit Included</h4>
+                        <p class="text-[11px] text-gray-500">Always provided for your comfort and safety.</p>
                     </div>
-                    <div class="p-4 bg-slate-50 rounded-lg">
-                        <i class="fa-solid fa-graduation-cap text-3xl text-cyan-500 mb-2"></i>
-                        <h4 class="font-bold text-sm">Step-by-Step Coaching</h4>
-                        <p class="text-xs text-gray-500 mt-1">Perfect for absolute beginners to start surfing safely.</p>
+                    <div class="p-3 bg-slate-50 rounded-lg">
+                        <i class="fa-solid fa-shield-halved text-2xl text-cyan-500 mb-1"></i>
+                        <h4 class="font-bold text-xs">Insurance Covered</h4>
+                        <p class="text-[11px] text-gray-500">Accident and civil liability insurance included.</p>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg">
+                        <i class="fa-solid fa-camera text-2xl text-cyan-500 mb-1"></i>
+                        <h4 class="font-bold text-xs">Free Photos</h4>
+                        <p class="text-[11px] text-gray-500">We capture your best surf moments at no extra cost.</p>
                     </div>
                 </div>
             </div>
@@ -94,16 +103,111 @@
             <h2 class="text-3xl font-extrabold text-[#002447] mb-4 border-b-4 border-cyan-400 inline-block pb-2">About Sitges Surfing</h2>
             <div class="bg-white p-6 rounded-xl shadow-sm border space-y-4 text-gray-700 leading-relaxed">
                 <p class="text-lg font-semibold text-cyan-600">Welcome to Sitges' ultimate summer surf project!</p>
-                <p>We are thrilled to open our brand new surf club directly at **Aiguadolç beach**, one of the finest spots in town. Our mission is to introduce you to the magic of surfing, helping you build confidence, balance, and skills from day one.</p>
-                <p>By running our program throughout the peak summer months, we ensure consistent training conditions that blend perfectly into your summer routine.</p>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-4">
+                <p>We are thrilled to open our brand new surf club directly at <strong>Aiguadolç beach</strong>. Our mission is to introduce you to the magic of surfing, helping you build confidence, balance, and skills from day one. Surfing is fun, healthy, and a magnificent way to enjoy the sea.</p>
+                <p>By running our program throughout the peak summer months, we ensure consistent training conditions that blend perfectly into your summer holiday routine.</p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
                     <div class="border-l-4 border-amber-400 pl-3">
-                        <h4 class="font-bold text-sm">All Summer Long</h4>
-                        <p class="text-xs text-gray-500">Operating daily from early June straight through to September.</p>
+                        <h4 class="font-bold text-sm">Certified Monitors</h4>
+                        <p class="text-xs text-gray-500">Professional coaches with authentic passion and deep experience in the ocean.</p>
                     </div>
                     <div class="border-l-4 border-cyan-400 pl-3">
-                        <h4 class="font-bold text-sm">Everyone is Welcome</h4>
-                        <p class="text-xs text-gray-500">Whether it is your very first time touching a board or you are looking to refine your stance.</p>
+                        <h4 class="font-bold text-sm">Great Vibes</h4>
+                        <p class="text-xs text-gray-500">Fun, companionship, and absolute respect for the ocean at all times.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-benefits" class="tab-content max-w-4xl mx-auto px-6 py-12">
+            <div class="text-center mb-8">
+                <h2 class="text-3xl font-extrabold text-[#002447] mb-2 border-b-4 border-cyan-400 inline-block pb-2">Health & Mental Benefits</h2>
+                <p class="text-gray-500 text-sm">Why you should join Sitges Surfing this summer to upgrade your lifestyle.</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                    <div class="w-12 h-12 bg-cyan-50 text-cyan-500 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3"><i class="fa-solid fa-heart-pulse"></i></div>
+                    <h3 class="font-bold text-slate-800 text-sm mb-1">Increased Resistance</h3>
+                    <p class="text-xs text-gray-500">Boost your stamina, cardiovascular endurance, and full body conditioning dramatically.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                    <div class="w-12 h-12 bg-cyan-50 text-cyan-500 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3"><i class="fa-solid fa-dumbbell"></i></div>
+                    <h3 class="font-bold text-slate-800 text-sm mb-1">Muscle Strengthening</h3>
+                    <p class="text-xs text-gray-500">Paddle to tone your upper body and stand up to build solid core and legs.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center">
+                    <div class="w-12 h-12 bg-cyan-50 text-cyan-500 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3"><i class="fa-solid fa-person-walking-luce"></i></div>
+                    <h3 class="font-bold text-slate-800 text-sm mb-1">Improved Balance</h3>
+                    <p class="text-xs text-gray-500">Enhance your dynamic core stabilization, spatial coordination, and reflexes.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center sm:col-span-1 md:col-span-1">
+                    <div class="w-12 h-12 bg-cyan-50 text-cyan-500 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3"><i class="fa-solid fa-brain"></i></div>
+                    <h3 class="font-bold text-slate-800 text-sm mb-1">Stress Reduction</h3>
+                    <p class="text-xs text-gray-500">Disconnect from the routine, immerse yourself in nature, and clear your mind completely.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-100 shadow-sm text-center sm:col-span-2 md:col-span-2">
+                    <div class="w-12 h-12 bg-amber-50 text-amber-500 rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-3"><i class="fa-solid fa-face-smile-beam"></i></div>
+                    <h3 class="font-bold text-slate-800 text-sm mb-1">Increased Self-Esteem</h3>
+                    <p class="text-xs text-gray-500">Overcome challenges, catch your very first real wave, and build deep personal confidence.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-safety" class="tab-content max-w-5xl mx-auto px-6 py-12">
+            <h2 class="text-3xl font-extrabold text-[#002447] mb-6 border-b-4 border-cyan-400 inline-block pb-2">Place & Security Spaces</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-xl border shadow-sm space-y-4">
+                    <div class="flex items-center space-x-3 text-cyan-600 font-bold text-lg">
+                        <i class="fa-solid fa-house-user text-2xl"></i>
+                        <h3>Our Beach Booth & Materials</h3>
+                    </div>
+                    <p class="text-sm text-gray-600">
+                        We rent a little booth right on the sand of Aiguadolç beach. This serves as our headquarters where we store all premium materials and conduct our strategy meetings before hitting the water.
+                    </p>
+                    <div class="bg-slate-50 p-4 rounded-lg border-l-4 border-cyan-500">
+                        <h4 class="font-semibold text-xs text-slate-800 mb-1">Inside the Booth:</h4>
+                        <p class="text-xs text-gray-500">We have a massive stock of top-tier surfboards, specialized wetsuits, and lifejackets available for everyone. <span class="text-cyan-600 font-semibold">Optionally, you can buy your own material here and keep it forever!</span></p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl border shadow-sm space-y-4">
+                    <div class="flex items-center space-x-3 text-amber-600 font-bold text-lg">
+                        <i class="fa-solid fa-user-shield text-2xl"></i>
+                        <h3>Active Safety & Crew</h3>
+                    </div>
+                    <p class="text-sm text-gray-600">
+                        Your absolute safety is our number one priority. We operate under strict surveillance systems to let you learn with piece of mind.
+                    </p>
+                    <ul class="space-y-2 text-xs text-gray-600 font-medium">
+                        <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mr-2 mt-0.5"></i> <span><strong>Sergi & Martí:</strong> In charge of direct water training and leading all technical physical tasks.</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mr-2 mt-0.5"></i> <span><strong>Dedicated Lifeguard:</strong> An additional lifeguard (socorrista) permanently monitors the active zone to make sure absolutely no one drowns.</span></li>
+                        <li class="flex items-start"><i class="fa-solid fa-check text-green-500 mr-2 mt-0.5"></i> <span><strong>Motorboat Rescue:</strong> We keep a rapid-response motorboat deployed on standby to complete any sudden open water rescue.</span></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="tab-rules" class="tab-content max-w-4xl mx-auto px-6 py-12">
+            <h2 class="text-3xl font-extrabold text-[#002447] mb-4 border-b-4 border-cyan-400 inline-block pb-2">Important Surf Rules</h2>
+            <div class="bg-white p-6 rounded-xl shadow-sm border space-y-4 text-sm text-gray-700 leading-relaxed">
+                <p>Surfing is an incredible lifestyle where people ride waves on a surfboard. The surfer paddles hard with their arms to catch a building wave, stands up swiftly, and balances across the face of the wave. However, to keep it fun and safe for everyone, we must strictly respect the universal ocean rules:</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                    <div class="p-3 bg-slate-50 rounded-lg border-t-4 border-red-400">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase mb-1">1. Wave Priority</h4>
+                        <p class="text-xs text-gray-500">Always respect other surfers in the lineup. The person positioned closest to the peak (where the wave breaks first) has absolute priority.</p>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg border-t-4 border-red-400">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase mb-1">2. Do Not Drop In</h4>
+                        <p class="text-xs text-gray-500">Never take off on a wave if another surfer is already riding it. Dropping in is dangerous and disrespectful.</p>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg border-t-4 border-red-400">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase mb-1">3. Keep Board Control</h4>
+                        <p class="text-xs text-gray-500">Stay fully aware of your surroundings, stay away from other swimmers, and never abandon or lose control of your board.</p>
+                    </div>
+                    <div class="p-3 bg-slate-50 rounded-lg border-t-4 border-green-400">
+                        <h4 class="font-bold text-xs text-slate-800 uppercase mb-1">4. Be Careful & Have Fun</h4>
+                        <p class="text-xs text-gray-500">Surfing is an amazing sport, but following these basic codes is critical to maintaining a secure and friendly community environment.</p>
                     </div>
                 </div>
             </div>
@@ -111,19 +215,19 @@
 
         <section id="tab-pricing" class="tab-content max-w-6xl mx-auto px-6 py-12">
             <div class="text-center mb-8">
-                <h2 class="text-3xl font-extrabold text-[#002447] mb-2 border-b-4 border-cyan-400 inline-block pb-2">Our Plans & Rates</h2>
-                <p class="text-gray-500 text-sm">Monthly pricing breakdowns based on our standard rate of €17 per lesson.</p>
+                <h2 class="text-3xl font-extrabold text-[#002447] mb-2 border-b-4 border-cyan-400 inline-block pb-2">Our Monthly Plans</h2>
+                <p class="text-gray-500 text-sm">Monthly pricing models calculated carefully based on our regular class fee of €17.</p>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div class="bg-white border rounded-xl p-6 shadow-sm flex flex-col justify-between text-center">
                     <div>
-                        <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest block mb-2">Casual</span>
-                        <h3 class="text-xl font-bold text-slate-800">1 Lesson / week</h3>
+                        <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest block mb-2">Basic</span>
+                        <h3 class="text-lg font-bold text-slate-800">1 Lesson / week</h3>
                         <p class="text-xs text-gray-400 mt-1">4 lessons total per month</p>
                         <div class="my-6">
                             <span class="text-4xl font-extrabold text-[#002447]">€68<span class="text-sm font-medium text-gray-500">/mo</span></span>
-                            <span class="text-xs text-gray-500 block mt-1">(17 × 4 = €68)</span>
+                            <span class="text-xs text-gray-500 block mt-1">(17 × 4 = €68 per month)</span>
                         </div>
                     </div>
                     <button onclick="switchTab('register')" class="w-full bg-slate-100 hover:bg-cyan-500 hover:text-white font-bold py-2 rounded transition text-sm">Choose Plan</button>
@@ -131,12 +235,12 @@
                 <div class="bg-white border-2 border-cyan-500 rounded-xl p-6 shadow-md flex flex-col justify-between text-center relative">
                     <span class="absolute -top-3 left-1/2 transform -translate-x-1/2 bg-cyan-500 text-white font-bold text-[10px] px-3 py-1 rounded-full uppercase tracking-wider">Most Recommended</span>
                     <div>
-                        <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest block mb-2">Steady</span>
-                        <h3 class="text-xl font-bold text-slate-800">2 Lessons / week</h3>
+                        <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest block mb-2">Progress</span>
+                        <h3 class="text-lg font-bold text-slate-800">2 Lessons / week</h3>
                         <p class="text-xs text-gray-400 mt-1">8 lessons total per month</p>
                         <div class="my-6">
                             <span class="text-4xl font-extrabold text-[#002447]">€136<span class="text-sm font-medium text-gray-500">/mo</span></span>
-                            <span class="text-xs text-gray-500 block mt-1">(17 × 8 = €136)</span>
+                            <span class="text-xs text-gray-500 block mt-1">(17 × 8 = €136 per month)</span>
                         </div>
                     </div>
                     <button onclick="switchTab('register')" class="w-full bg-cyan-500 hover:bg-cyan-600 text-white font-bold py-2 rounded transition text-sm shadow">Choose Plan</button>
@@ -144,11 +248,11 @@
                 <div class="bg-slate-900 text-white border rounded-xl p-6 shadow-sm flex flex-col justify-between text-center">
                     <div>
                         <span class="text-xs font-bold text-amber-400 uppercase tracking-widest block mb-2">Intensive</span>
-                        <h3 class="text-xl font-bold">4 Lessons / week</h3>
+                        <h3 class="text-lg font-bold">4 Lessons / week</h3>
                         <p class="text-xs text-slate-400 mt-1">16 lessons total per month</p>
                         <div class="my-6">
                             <span class="text-4xl font-extrabold text-cyan-400">€272<span class="text-sm font-medium text-slate-400">/mo</span></span>
-                            <span class="text-xs text-slate-400 block mt-1">(17 × 16 = €272)</span>
+                            <span class="text-xs text-slate-400 block mt-1">(17 × 16 = €272 per month)</span>
                         </div>
                     </div>
                     <button onclick="switchTab('register')" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-2 rounded transition text-sm">Choose Plan</button>
@@ -157,26 +261,26 @@
         </section>
 
         <section id="tab-schedule" class="tab-content max-w-4xl mx-auto px-6 py-12">
-            <h2 class="text-3xl font-extrabold text-[#002447] mb-4 border-b-4 border-cyan-400 inline-block pb-2">Dates & Schedule</h2>
+            <h2 class="text-3xl font-extrabold text-[#002447] mb-4 border-b-4 border-cyan-400 inline-block pb-2">Summer Dates & Daily Shifts</h2>
             
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-4">
                 <div class="bg-white p-6 rounded-xl border shadow-sm flex items-start space-x-4">
-                    <div class="p-3 bg-cyan-50 text-cyan-600 rounded-lg text-2xl"><i class="fa-regular fa-calendar-days"></i></div>
+                    <div class="p-3 bg-cyan-50 text-cyan-600 rounded-lg text-xl"><i class="fa-regular fa-calendar-days"></i></div>
                     <div>
-                        <h3 class="font-bold text-lg text-[#002447]">Operation Dates</h3>
-                        <p class="text-sm text-gray-600 mt-1">We run classes every day throughout the entire summer:</p>
+                        <h3 class="font-bold text-base text-[#002447]">Operation Dates</h3>
+                        <p class="text-xs text-gray-600 mt-1">We operate continuously all summer long:</p>
                         <p class="text-sm font-bold text-cyan-600 mt-2">From June 2nd to September 5th</p>
                     </div>
                 </div>
 
                 <div class="bg-white p-6 rounded-xl border shadow-sm flex items-start space-x-4">
-                    <div class="p-3 bg-amber-50 text-amber-600 rounded-lg text-2xl"><i class="fa-regular fa-clock"></i></div>
+                    <div class="p-3 bg-amber-50 text-amber-600 rounded-lg text-xl"><i class="fa-regular fa-clock"></i></div>
                     <div>
-                        <h3 class="font-bold text-lg text-[#002447]">Daily Shifts</h3>
-                        <p class="text-sm text-gray-600 mt-1">Each single class has a strict duration of <strong>2 hours</strong>. You can book either morning or afternoon blocks:</p>
-                        <ul class="text-sm font-semibold text-slate-700 mt-3 list-disc pl-4 space-y-1">
-                            <li>Morning: <span class="text-cyan-600">10:00 to 12:00 AM</span></li>
-                            <li>Afternoon: <span class="text-cyan-600">17:00 to 19:00 PM</span></li>
+                        <h3 class="font-bold text-base text-[#002447]">Daily Schedule</h3>
+                        <p class="text-xs text-gray-600 mt-1">Each high-performance class has an exact duration of <strong>2 hours</strong>. Choose your best shift:</p>
+                        <ul class="text-xs font-semibold text-slate-700 mt-2 list-disc pl-4 space-y-1">
+                            <li>Morning Block: <span class="text-cyan-600">10:00 to 12:00 AM</span></li>
+                            <li>Afternoon Block: <span class="text-cyan-600">17:00 to 19:00 PM</span></li>
                         </ul>
                     </div>
                 </div>
@@ -186,25 +290,25 @@
         <section id="tab-register" class="tab-content max-w-md mx-auto px-6 py-12">
             <div class="bg-white border rounded-xl p-6 shadow-md">
                 <div class="text-center mb-6">
-                    <h2 class="text-2xl font-extrabold text-[#002447]">Register on Our Web</h2>
-                    <p class="text-xs text-gray-400 mt-1">Create your student account to secure your spot at Sitges Surfing.</p>
+                    <h2 class="text-2xl font-extrabold text-[#002447]">Register Online</h2>
+                    <p class="text-xs text-gray-400 mt-1">Create your secure surfer account to join us in Sitges Surfing.</p>
                 </div>
                 
-                <form onsubmit="handleFormSubmit(event, 'Registration successful! Welcome to Sitges Surfing.')" class="space-y-4">
+                <form onsubmit="handleFormSubmit(event, 'Registration successful! Welcome to the surf club.')" class="space-y-4">
                     <div>
                         <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Full Name</label>
-                        <input type="text" required placeholder="John Doe" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
+                        <input type="text" required placeholder="Sergi Lafont" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Email Address</label>
-                        <input type="email" required placeholder="you@example.com" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
+                        <input type="email" required placeholder="student@sitgessurf.com" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Password</label>
                         <input type="password" required placeholder="••••••••" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
                     </div>
                     <div>
-                        <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Preferred Frequency Plan</label>
+                        <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Frequency Plan</label>
                         <select class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
                             <option>1 Lesson per week (€68/month)</option>
                             <option>2 Lessons per week (€136/month)</option>
@@ -224,13 +328,13 @@
             <div class="bg-white border rounded-xl p-6 shadow-md">
                 <div class="text-center mb-6">
                     <h2 class="text-2xl font-extrabold text-[#002447]">Log In</h2>
-                    <p class="text-xs text-gray-400 mt-1">Access your student portal dashboard.</p>
+                    <p class="text-xs text-gray-400 mt-1">Access your private student panel.</p>
                 </div>
                 
                 <form onsubmit="handleFormSubmit(event, 'Logged in successfully!')" class="space-y-4">
                     <div>
                         <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Email Address</label>
-                        <input type="email" required placeholder="you@example.com" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
+                        <input type="email" required placeholder="student@sitgessurf.com" class="w-full border rounded p-2 text-sm bg-gray-50 focus:outline-none focus:border-cyan-500">
                     </div>
                     <div>
                         <label class="block text-xs font-bold text-gray-600 uppercase mb-1">Password</label>
@@ -255,7 +359,7 @@
             </div>
             <div>
                 <h4 class="font-bold text-sm tracking-wider uppercase mb-3 text-cyan-400">Direct Contact</h4>
-                <p class="text-xs text-gray-300"><i class="fa-solid fa-envelope text-cyan-400 mr-2"></i> info@sitgessurfing.com</p>
+                <p class="text-xs text-gray-300"><i class="fa-solid fa-envelope text-cyan-400 mr-2"></i> info@sitgessurf.com</p>
                 <p class="text-xs text-gray-300 mt-1"><i class="fa-solid fa-phone text-cyan-400 mr-2"></i> +34 600 123 456</p>
             </div>
             <div>
@@ -263,38 +367,39 @@
                 <div class="flex space-x-4 text-xl">
                     <a href="#" class="text-pink-400 hover:text-pink-300"><i class="fa-brands fa-instagram"></i></a>
                     <a href="#" class="text-blue-400 hover:text-blue-300"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" class="text-red-400 hover:text-red-300"><i class="fa-brands fa-youtube"></i></a>
                 </div>
             </div>
         </div>
         <div class="max-w-7xl mx-auto border-t border-slate-800 pt-6 text-center text-xs text-gray-400">
-            © 2026 Sitges Surfing - All rights reserved.
+            © 2026 Sitges Surfing - All rights reserved. Made by Sergi & Martí (2º ESO).
         </div>
     </footer>
 
     <script>
         function switchTab(tabId) {
-            // Hide all tab content elements
+            // Hide all tab content containers
             const contents = document.querySelectorAll('.tab-content');
             contents.forEach(content => content.classList.remove('active'));
 
-            // Display target container
+            // Display selected target element
             const targetTab = document.getElementById('tab-' + tabId);
             if(targetTab) {
                 targetTab.classList.add('active');
             }
 
-            // Manage nav links active styling
+            // Manage navbar interactive link text colors
             const links = document.querySelectorAll('.nav-link');
             links.forEach(link => link.classList.remove('text-cyan-400'));
             
-            // Instantly viewport scroll smoothly back up
+            // Instantly push browser layout viewport back to top smoothly
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function handleFormSubmit(event, successMessage) {
-            event.preventDefault(); // Prevents true server reload
+            event.preventDefault(); // Prevents layout engine crashes or reload cycles
             alert(successMessage);
-            switchTab('home'); // Automatically cycles back to landing
+            switchTab('home'); // Cycle back seamlessly
         }
     </script>
 </body>
